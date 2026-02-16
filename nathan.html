@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan Biz | Premium</title>
+    <link rel="stylesheet" href="nathan.css">
+</head>
+<body>
+
+    <nav>
+    <div class="logo-nathan">
+    <div class="logo-icon">N</div>
+    <div class="logo-text">NAT<span>BIZ</span></div>
+</div>
+    <ul class="nav-links">
+        <li><a onclick="navigation('accueil')">Accueil</a></li>
+        <li><a onclick="navigation('catalogue')">Catalogue</a></li>
+        <li><a onclick="navigation('propos')">À Propos</a></li>
+        <li><a onclick="navigation('contact')">Contact</a></li>
+        <li><a onclick="navigation('resultats')">Résultats</a></li>
+        <li><a onclick="navigation('aide')">Aide ❓</a></li>
+    </ul>
+    <div class="burger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav> 
+
+    <main>
+        <section id="accueil" class="page active">
+            <h1 class="magic-text">L'Excellence Digitale</h1>
+            <p>Propulsez votre business avec Nathan.</p>
+
+           <div class="hero-wrapper">
+    <div class="glow-sphere"></div>
+    
+    <div class="hero-content">
+        <div class="welcome-badge">Propulsé par Nathan Business</div>
+        <h1 class="hero-title">L'Excellence <br><span class="text-glow">Digitale & Sportive</span></h1>
+        <p class="hero-description">
+            Transformez votre vie sur tous les plans. Que ce soit pour <b>générer des revenus</b>, 
+            maîtriser le <b>basket</b> ou forger votre mental à la <b>boxe</b>, vous êtes au bon endroit.
+        </p>
+        
+        <div class="hero-actions">
+            <button class="btn-primary" onclick="navigation('catalogue')">Explorer le Catalogue</button>
+            <a href="https://chat.whatsapp.com/LufbbwaNAfwD56RWmngv0k?mode=gi_t" target="_blank" class="btn-secondary">Rejoindre le Groupe</a>
+        </div>
+
+        <div class="hero-features">
+            <div class="feat"><span>64-11</span> Score Victoire</div>
+            <div class="feat"><span>+1000</span> Membres VIP</div>
+            <div class="feat"><span>24h/7</span> Support Coach</div>
+        </div>
+    </div>
+
+    <div class="hero-image-area">
+        <div class="abstract-shape">
+            <span class="icon-big">🚀</span>
+        </div>
+    </div>
+</div> 
+        </section>
+
+        <section id="catalogue" class="page">
+            <h1>Nos Offres</h1>
+            <p>Découvrez nos solutions exclusives.</p>
+
+    <div class="catalog-header">
+        <h2 class="magic-text">Dominez tous les terrains</h2>
+        <p>Du business au sport, l'excellence reste la même.</p>
+    </div>
+
+    <div class="catalog-container">
+    <div class="catalog-header">
+        <h2 class="magic-text">Dominez tous les terrains</h2>
+        <p>Du business au sport, l'excellence reste la même.</p>
+    </div>
+
+    <div class="product-grid">
+        <div class="product-card business">
+            <div class="category-tag">Business</div>
+            <div class="product-icon">💰</div>
+            <h3>Pack Activation VIP</h3>
+            <p>Explosez vos revenus avec Hiveqash et parrainez en masse.</p>
+            <div class="product-price">4 500 FCFA</div>
+            <button class="buy-btn" onclick="buyProduct('Pack Business', '4500')">S'activer</button>
+        </div>
+
+        <div class="product-card basket">
+            <div class="category-tag">Coaching Sport</div>
+            <div class="product-icon">🏀</div>
+            <h3>Séance Basket-ball</h3>
+            <p>Amélioration du shoot et lecture de jeu. Devenez un vrai MVP.</p>
+            <div class="product-price">3 000 FCFA</div>
+            <button class="buy-btn" onclick="buyProduct('Coaching Basket', '3000')">Réserver</button>
+        </div>
+
+        <div class="product-card boxe">
+            <div class="category-tag">Mental & Combat</div>
+            <div class="product-icon">🥊</div>
+            <h3>Coaching Boxe</h3>
+            <p>Technique et discipline. Forgez-vous un mental d'acier.</p>
+            <div class="product-price">5 000 FCFA</div>
+            <button class="buy-btn" onclick="buyProduct('Coaching Boxe', '5000')">Monter sur le ring</button>
+        </div>
+    </div>
+</div>
+        </section>
+
+        <section id="propos" class="page">
+            <h1>À Propos</h1>
+            <p>Expert en croissance numérique.</p>
+
+            <div class="about-container">
+    <div class="about-grid">
+        <div class="about-image">
+            <div class="image-frame">
+                <img src="image/nathan-photo.jpeg" alt="yarga nathan" style="width: 100%; height: 100%; object-fit: cover; border-radius: 30px;">
+            </div>
+            <div class="experience-badge">
+                <b>5+</b> Ans d'Expérience
+            </div>
+        </div>
+
+        <div class="about-text">
+            <h2 class="magic-text">À propos de moi</h2>
+            <h3>Yarga Nathan</h3>
+            <p class="role-title">Entrepreneur Digital & Coach Sportif</p>
+            
+            <p class="description">
+                Passionné par la performance, j'aide les individus à se dépasser physiquement et financièrement. 
+                Mon approche combine la discipline du <b>sport de haut niveau</b> (Basket & Boxe) 
+                avec les stratégies modernes du <b>business en ligne</b>.
+            </p>
+
+            <div class="skills-list">
+                <div class="skill-item">
+                    <span class="skill-icon">💼</span>
+                    <div>
+                        <h4>Business Mentor</h4>
+                        <p>Expert en affiliation et réseaux sociaux.</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-icon">🥊</span>
+                    <div>
+                        <h4>Coach Physique</h4>
+                        <p>Préparation mentale, Boxe et Basket-ball.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </section>
+
+        <section id="contact" class="page">
+            <h1>Contact</h1>
+            <p>Rejoignez-nous sur les réseaux.</p>
+
+           <div class="contact-container">
+    <div class="contact-grid">
+        <div class="contact-text">
+            <h2 class="magic-text">Me Contacter</h2>
+            <p class="role-title">Disponible pour vos projets</p>
+            
+            <p class="description">
+                Besoin d'un coaching en <b>Basket</b>, en <b>Boxe</b> ou d'activer votre business ? 
+                Envoyez-moi un message direct et commençons à travailler sur vos objectifs dès aujourd'hui.
+            </p>
+
+            <div class="contact-links-list">
+                <a href="https://chat.whatsapp.com/LufbbwaNAfwD56RWmngv0k?mode=gi_t" target="_blank" class="contact-card-item">
+                    <span class="skill-icon">📱</span>
+                    <div>
+                        <h4>WhatsApp VIP</h4>
+                        <p>Rejoignez le groupe pour une réponse immédiate.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-image">
+            <div class="image-frame">
+                <img src="image/photo.jpeg" alt="Contact Nathan" style="width: 100%; height: 100%; object-fit: cover; border-radius: 30px;">
+            </div>
+        </div>
+    </div>
+</div>
+        </section>
+         
+<section id="resultats" class="page">
+    <div class="about-container">
+        <h2 class="magic-text">Preuves de Succès</h2>
+        <p class="role-title">Résultats réels de mes partenaires et élèves</p>
+
+        <div class="testimonial-flex">
+            <div class="testimonial-content">
+                <div class="testimonial-badge">HIVEQASH PRO</div>
+                <span class="quote-large">“</span>
+                <p class="testimonial-main-text">
+                    "Nathan m'a aidé à comprendre le système <b>Hiveqash</b>. En seulement 2 semaines, j'ai non seulement rentabilisé mon pack, mais j'ai commencé à générer des profits quotidiens. Sa stratégie est imbattable !"
+                </p>
+                <div class="client-detail">
+                    <div class="client-avatar">MK</div>
+                    <div>
+                        <strong>Marc Kouka</strong>
+                        <span>Entrepreneur Digital</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-visual">
+                <div class="screenshot-frame">
+                    <img src="image/nathan.jpeg" alt="Preuve de gain Hiveqash">
+                    <div class="verify-badge">✓ Vérifié</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <section id="aide" class="page">
+            <div class="about-container">
+        <h2 class="magic-text">Comment ça fonctionne ?</h2>
+        <div class="skills-list">
+            <div class="skill-item">
+                <span class="skill-icon">💳</span>
+                <div>
+                    <h4>Activation Business</h4>
+                    <p>Choisissez votre pack dans le catalogue, cliquez sur 'S'activer'. Vous serez redirigé vers mon groupe pour recevoir votre code d'activation après paiement.</p>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-icon">🏀</span>
+                <div>
+                    <h4>Réservation Coaching</h4>
+                    <p>Pour le basket ou la boxe, contactez-moi 24h à l'avance pour fixer le lieu et l'heure de la séance sur Brazzaville ou Pointe-Noire.</p>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-icon">🔒</span>
+                <div>
+                    <h4>Sécurité & Fiabilité</h4>
+                    <p>Tous les paiements sont sécurisés et l'accompagnement est garanti jusqu'à vos premiers résultats.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Nathan Business - Tous droits réservés</p>
+            <div class="social-links">
+                <span>WhatsApp</span> | <span>Telegram</span> | <span>Facebook</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="nathan.js"></script>
+</body>
+</html>
